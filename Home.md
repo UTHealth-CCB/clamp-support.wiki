@@ -1,4 +1,4 @@
-#Welcome to the clamp-support wiki!#
+#Welcome to the CLAMP Wiki!#
 
 ## Command line version ##
 
